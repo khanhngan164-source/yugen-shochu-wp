@@ -18,6 +18,18 @@ yugen-shochu-wp/
 └── KHAC-DEMO-VA-VIEC-CHO.md   Chỗ khác demo + việc chờ Yugen cung cấp
 ```
 
+
+## Demo không cần hosting (WordPress Playground)
+
+**Mở demo:** https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/khanhngan164-source/yugen-shochu-wp/main/playground/blueprint.json
+
+- WordPress chạy ngay trong trình duyệt của người xem, kèm đủ ACF, Polylang, Safe SVG và nội dung EN/VN.
+- Đã đăng nhập sẵn bằng quyền admin: bấm vào thanh trên cùng là vào được wp-admin để thử sửa nội dung.
+- Mỗi lần mở là một bản mới tinh. Sửa gì cũng chỉ nằm trong tab đó, đóng tab là mất, không ảnh hưởng người khác.
+- Lần mở đầu mất khoảng 30–60 giây để khởi động. Trên điện thoại vẫn chạy được, nhưng chậm hơn máy tính.
+- Cần repo ở chế độ **Public**, vì Playground tải theme thẳng từ nhánh `main`.
+- Cấu hình nằm ở `playground/blueprint.json`.
+
 ## Yêu cầu
 
 - WordPress 6.5 trở lên (đã chạy thử trên 7.1.5), PHP 8.1 trở lên (khuyến nghị 8.2+).

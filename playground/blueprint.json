@@ -1,0 +1,58 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Yugen Shochu — demo",
+		"description": "Theme yugen + ACF + Polylang + Safe SVG, with EN/VN starter content.",
+		"author": "yugen"
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "advanced-custom-fields"
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "polylang"
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "safe-svg"
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/khanhngan164-source/yugen-shochu-wp",
+				"ref": "main",
+				"path": "yugen",
+				"refType": "branch"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "yugen"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require_once '/wordpress/wp-load.php'; $r = yugen_import_content(); if ( is_wp_error( $r ) ) { throw new Exception( $r->get_error_message() ); }"
+		}
+	]
+}
