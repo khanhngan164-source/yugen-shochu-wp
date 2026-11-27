@@ -1,0 +1,2066 @@
+{
+  "key": "group_yugen_home",
+  "title": "Nội dung trang chủ",
+  "fields": [
+    {
+      "key": "field_yg_tab_hero",
+      "label": "1. Hero",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_hero_vt",
+      "label": "Chữ Nhật viết dọc",
+      "name": "hero_vt",
+      "type": "text",
+      "instructions": "Ví dụ: 本格焼酎　福岡",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_kicker",
+      "label": "Dòng nhỏ phía trên tiêu đề",
+      "name": "hero_kicker",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_title",
+      "label": "Tiêu đề lớn",
+      "name": "hero_title",
+      "type": "textarea",
+      "instructions": "Muốn tô hồng một từ, đặt nó giữa hai dấu sao, ví dụ: *inspiration*. Bấm Enter để xuống dòng.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_lead",
+      "label": "Đoạn giới thiệu",
+      "name": "hero_lead",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 3,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_btn1",
+      "label": "Chữ nút 1 (đến phần Sản phẩm)",
+      "name": "hero_btn1",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_btn2",
+      "label": "Chữ nút 2 (đến phần Ghé thăm)",
+      "name": "hero_btn2",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_hero_image",
+      "label": "Ảnh chai (hero)",
+      "name": "hero_image",
+      "type": "image",
+      "instructions": "Ảnh dọc, nền sạch. Nên cao ≥ 1400px.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "id",
+      "library": "all",
+      "preview_size": "medium",
+      "mime_types": "jpg, jpeg, png, webp",
+      "min_width": "",
+      "max_size": 8
+    },
+    {
+      "key": "field_yg_hero_image_alt",
+      "label": "Mô tả ảnh cho người khiếm thị (alt)",
+      "name": "hero_image_alt",
+      "type": "text",
+      "instructions": "Mô tả ngắn ảnh bằng ngôn ngữ của trang này.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_yugen",
+      "label": "2. Yūgen 幽玄",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_yugen_kanji",
+      "label": "Chữ Hán lớn (viết dọc)",
+      "name": "yugen_kanji",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_yugen_kana",
+      "label": "Chữ Kana nhỏ (viết dọc)",
+      "name": "yugen_kana",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_yugen_eyebrow",
+      "label": "Nhãn nhỏ (eyebrow)",
+      "name": "yugen_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_yugen_title",
+      "label": "Tiêu đề",
+      "name": "yugen_title",
+      "type": "textarea",
+      "instructions": "Muốn tô hồng một từ, đặt nó giữa hai dấu sao, ví dụ: *inspiration*. Bấm Enter để xuống dòng.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_yugen_text",
+      "label": "Đoạn văn",
+      "name": "yugen_text",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 4,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_story",
+      "label": "3. Câu chuyện",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_story_left",
+      "label": "Cột trái (nhà chưng cất)",
+      "name": "story_left",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_story_left_eyebrow",
+          "label": "Nhãn nhỏ",
+          "name": "eyebrow",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_story_left_title",
+          "label": "Tiêu đề",
+          "name": "title",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_story_left_text",
+          "label": "Đoạn văn",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "rows": 4,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_story_right",
+      "label": "Cột phải (Yugen Bar)",
+      "name": "story_right",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_story_right_eyebrow",
+          "label": "Nhãn nhỏ",
+          "name": "eyebrow",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_story_right_title",
+          "label": "Tiêu đề",
+          "name": "title",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_story_right_text",
+          "label": "Đoạn văn",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "rows": 4,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_tab_product",
+      "label": "4. Sản phẩm",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_product_image",
+      "label": "Ảnh chai (phần sản phẩm)",
+      "name": "product_image",
+      "type": "image",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "id",
+      "library": "all",
+      "preview_size": "medium",
+      "mime_types": "jpg, jpeg, png, webp",
+      "min_width": "",
+      "max_size": 8
+    },
+    {
+      "key": "field_yg_product_image_alt",
+      "label": "Mô tả ảnh (alt)",
+      "name": "product_image_alt",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_product_eyebrow",
+      "label": "Nhãn nhỏ",
+      "name": "product_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_product_title",
+      "label": "Tiêu đề",
+      "name": "product_title",
+      "type": "textarea",
+      "instructions": "Muốn tô hồng một từ, đặt nó giữa hai dấu sao, ví dụ: *inspiration*. Bấm Enter để xuống dòng.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_product_lead",
+      "label": "Đoạn giới thiệu",
+      "name": "product_lead",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 3,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_specs_msg",
+      "label": "Bảng thông số",
+      "name": "",
+      "type": "message",
+      "message": "Mỗi hàng gồm Nhãn và Nội dung. <strong>Nội dung trống thì cả hàng bị ẩn.</strong> Độ cồn và Dung tích đang để trống vì chưa chốt — chỉ điền khi Yugen đã xác nhận. Website không có ô giá (theo quy định không bán rượu online).",
+      "new_lines": "",
+      "esc_html": 0,
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      }
+    },
+    {
+      "key": "field_yg_spec_category",
+      "label": "Thông số: Dòng rượu",
+      "name": "spec_category",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_category_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_category_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_base",
+      "label": "Thông số: Nguyên liệu",
+      "name": "spec_base",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_base_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_base_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_distillery",
+      "label": "Thông số: Nhà chưng cất",
+      "name": "spec_distillery",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_distillery_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_distillery_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_crafted",
+      "label": "Thông số: Đồng sáng tạo",
+      "name": "spec_crafted",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_crafted_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_crafted_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_madefor",
+      "label": "Thông số: Dành cho",
+      "name": "spec_madefor",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_madefor_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_madefor_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_abv",
+      "label": "Thông số: Độ cồn",
+      "name": "spec_abv",
+      "type": "group",
+      "instructions": "CHỜ CHỐT — để trống.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_abv_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_abv_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_spec_volume",
+      "label": "Thông số: Dung tích",
+      "name": "spec_volume",
+      "type": "group",
+      "instructions": "CHỜ CHỐT — để trống.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_spec_volume_label",
+          "label": "Nhãn",
+          "name": "label",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_spec_volume_value",
+          "label": "Nội dung",
+          "name": "value",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "60",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_tab_enjoy",
+      "label": "5. Thưởng thức",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_enjoy_eyebrow",
+      "label": "Nhãn nhỏ",
+      "name": "enjoy_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_enjoy_title",
+      "label": "Tiêu đề",
+      "name": "enjoy_title",
+      "type": "textarea",
+      "instructions": "Muốn tô hồng một từ, đặt nó giữa hai dấu sao, ví dụ: *inspiration*. Bấm Enter để xuống dòng.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_enjoy_intro",
+      "label": "Câu giới thiệu",
+      "name": "enjoy_intro",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_enjoy_card_1",
+      "label": "Thẻ 1",
+      "name": "enjoy_card_1",
+      "type": "group",
+      "instructions": "Để trống tên = ẩn thẻ.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_1_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_1_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_1_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_enjoy_card_2",
+      "label": "Thẻ 2",
+      "name": "enjoy_card_2",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_2_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_2_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_2_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_enjoy_card_3",
+      "label": "Thẻ 3",
+      "name": "enjoy_card_3",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_3_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_3_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_3_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_enjoy_card_4",
+      "label": "Thẻ 4",
+      "name": "enjoy_card_4",
+      "type": "group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_4_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_4_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_4_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_enjoy_card_5",
+      "label": "Thẻ 5",
+      "name": "enjoy_card_5",
+      "type": "group",
+      "instructions": "Thẻ dự phòng. Để trống = ẩn.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_5_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_5_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_5_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_enjoy_card_6",
+      "label": "Thẻ 6",
+      "name": "enjoy_card_6",
+      "type": "group",
+      "instructions": "Thẻ dự phòng. Để trống = ẩn.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_yg_enjoy_card_6_jp",
+          "label": "Chữ Nhật",
+          "name": "jp",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_6_name",
+          "label": "Tên",
+          "name": "name",
+          "type": "text",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "35",
+            "class": "",
+            "id": ""
+          },
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "default_value": ""
+        },
+        {
+          "key": "field_yg_enjoy_card_6_text",
+          "label": "Mô tả",
+          "name": "text",
+          "type": "textarea",
+          "instructions": "",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "40",
+            "class": "",
+            "id": ""
+          },
+          "rows": 2,
+          "new_lines": "",
+          "maxlength": "",
+          "placeholder": "",
+          "default_value": ""
+        }
+      ]
+    },
+    {
+      "key": "field_yg_tab_unveiled",
+      "label": "6. Sự kiện (UNVEILED)",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_unveiled_msg",
+      "label": "Các Act",
+      "name": "",
+      "type": "message",
+      "message": "Các Act sự kiện được quản lý ở menu <strong>Acts (sự kiện)</strong> bên trái. Ở đây chỉ sửa tiêu đề khối và nút.",
+      "new_lines": "",
+      "esc_html": 0,
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      }
+    },
+    {
+      "key": "field_yg_unveiled_eyebrow",
+      "label": "Nhãn nhỏ",
+      "name": "unveiled_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_unveiled_title",
+      "label": "Tiêu đề lớn",
+      "name": "unveiled_title",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_unveiled_btn",
+      "label": "Chữ nút (mở Instagram)",
+      "name": "unveiled_btn",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_visit",
+      "label": "7. Ghé thăm",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_visit_eyebrow",
+      "label": "Nhãn nhỏ",
+      "name": "visit_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_visit_name",
+      "label": "Tên quán",
+      "name": "visit_name",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_visit_address",
+      "label": "Địa chỉ",
+      "name": "visit_address",
+      "type": "textarea",
+      "instructions": "Số điện thoại lấy từ Giao diện → Tuỳ biến → Liên hệ.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_visit_btn",
+      "label": "Chữ nút gọi đặt chỗ",
+      "name": "visit_btn",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_follow_eyebrow",
+      "label": "Khối Follow: nhãn nhỏ",
+      "name": "follow_eyebrow",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_follow_title",
+      "label": "Khối Follow: tiêu đề",
+      "name": "follow_title",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_visit_fineprint",
+      "label": "Dòng chữ nhỏ (pháp lý)",
+      "name": "visit_fineprint",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_footer",
+      "label": "8. Chân trang",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_footer_tagline",
+      "label": "Khẩu hiệu",
+      "name": "footer_tagline",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_footer_line",
+      "label": "Dòng phụ",
+      "name": "footer_line",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_footer_legal",
+      "label": "Dòng pháp lý (bắt buộc)",
+      "name": "footer_legal",
+      "type": "text",
+      "instructions": "Luôn giữ ý \"Không bán online · 18+\".",
+      "required": 1,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_footer_importer",
+      "label": "Đơn vị nhập khẩu / phân phối",
+      "name": "footer_importer",
+      "type": "textarea",
+      "instructions": "CHỜ CHỐT — để trống. Khi có giấy phép, điền tên và số giấy phép; dòng này sẽ hiện ở chân trang.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_menu",
+      "label": "9. Menu & nút",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_nav_story",
+      "label": "Menu: Câu chuyện",
+      "name": "nav_story",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_nav_shochu",
+      "label": "Menu: Sản phẩm",
+      "name": "nav_shochu",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_nav_enjoy",
+      "label": "Menu: Thưởng thức",
+      "name": "nav_enjoy",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_nav_unveiled",
+      "label": "Menu: Trải nghiệm",
+      "name": "nav_unveiled",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_nav_visit",
+      "label": "Menu: Ghé thăm",
+      "name": "nav_visit",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_nav_cta",
+      "label": "Menu mobile: nút gọi",
+      "name": "nav_cta",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_header_btn",
+      "label": "Nút trên header (desktop)",
+      "name": "header_btn",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "33",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_tab_seo",
+      "label": "10. SEO & chia sẻ",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_yg_seo_title",
+      "label": "Tiêu đề trang (Google, tab trình duyệt)",
+      "name": "seo_title",
+      "type": "text",
+      "instructions": "Khoảng 50–60 ký tự.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": 70,
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_seo_description",
+      "label": "Mô tả (Google)",
+      "name": "seo_description",
+      "type": "textarea",
+      "instructions": "Khoảng 120–155 ký tự.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 2,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_seo_image",
+      "label": "Ảnh khi chia sẻ Facebook/Zalo",
+      "name": "seo_image",
+      "type": "image",
+      "instructions": "Ngang 1200×630px. Để trống = dùng ảnh chai hero.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "id",
+      "library": "all",
+      "preview_size": "medium",
+      "mime_types": "jpg, jpeg, png, webp",
+      "min_width": "",
+      "max_size": 8
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "page-templates/home.php"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "acf_after_title",
+  "style": "seamless",
+  "label_placement": "top",
+  "instruction_placement": "field",
+  "hide_on_screen": [
+    "the_content",
+    "excerpt",
+    "discussion",
+    "comments",
+    "slug",
+    "author",
+    "format",
+    "featured_image",
+    "categories",
+    "tags",
+    "send-trackbacks"
+  ],
+  "active": true,
+  "description": "Toàn bộ chữ và ảnh trên trang chủ. Mỗi ngôn ngữ có một trang chủ riêng.",
+  "show_in_rest": 0,
+  "modified": 1795746900
+}

@@ -1,0 +1,71 @@
+{
+  "key": "group_yugen_act",
+  "title": "Chi tiết Act",
+  "fields": [
+    {
+      "key": "field_yg_act_date",
+      "label": "Thời gian",
+      "name": "act_date",
+      "type": "text",
+      "instructions": "Viết tự do, ví dụ: 22 Oct 2023 hoặc 08 – 17/12/2023",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "default_value": ""
+    },
+    {
+      "key": "field_yg_act_text",
+      "label": "Mô tả ngắn",
+      "name": "act_text",
+      "type": "textarea",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "rows": 3,
+      "new_lines": "",
+      "maxlength": "",
+      "placeholder": "",
+      "default_value": ""
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "yugen_act"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "acf_after_title",
+  "style": "seamless",
+  "label_placement": "top",
+  "instruction_placement": "field",
+  "hide_on_screen": [
+    "the_content",
+    "excerpt",
+    "discussion",
+    "comments",
+    "slug",
+    "author",
+    "featured_image"
+  ],
+  "active": true,
+  "description": "",
+  "show_in_rest": 0,
+  "modified": 1795746900
+}

@@ -1,0 +1,13 @@
+/*
+Theme Name: Yugen
+Theme URI: https://yugenshochu.com/
+Description: Custom theme for Yugen Shochu — an introduction site that points guests to Yugen Bar. No online sale. Requires ACF (free) and Polylang (free).
+Author: Yugen Shochu
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+Text Domain: yugen
+*/
+
+/* Styles live in assets/css/main.css (loaded by inc/assets.php). */
