@@ -73,6 +73,11 @@ function yugen_import_content() {
 	$options->set( 'redirect_lang', true );  // Front page of each language at / and /vi/ (no page slug).
 	$options->set( 'media_support', false );
 	$options->save();
+	// Languages are configured above: skip Polylang's first-run wizard and its notice.
+	delete_transient( 'pll_activation_redirect' );
+	if ( class_exists( 'PLL_Admin_Notices' ) ) {
+		PLL_Admin_Notices::dismiss( 'wizard' );
+	}
 	if ( method_exists( $model, 'clean_languages_cache' ) ) {
 		$model->clean_languages_cache();
 	}
